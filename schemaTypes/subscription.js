@@ -1,23 +1,20 @@
+// schemas/subscription.js
+
 export default {
     name: 'subscription',
     type: 'document',
-    title: 'Subscription',
+    title: 'Subscriptions',
     fields: [
       {
         name: 'email',
         type: 'string',
-        title: 'Email Address',
-        validation: Rule => Rule.required().email()
+        title: 'Email',
       },
       {
         name: 'subscribedAt',
         type: 'datetime',
         title: 'Subscribed At',
-        options: {
-          dateFormat: 'YYYY-MM-DD',
-          timeFormat: 'HH:mm:ss',
-          calendarTodayLabel: 'Today'
-        }
       }
     ]
   };
+  

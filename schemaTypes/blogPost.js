@@ -11,7 +11,7 @@ export default {
         list: [
           {title: 'Home', value: 'Home'},
           {title: 'Garden', value: 'Garden'},
-          {title: 'Outdoor Living', value: 'Outdoor Living'},
+          {title: 'Outdoor Living', value: 'Outdoor-Living'},
           {title: 'Parenting', value: 'Parenting'},
         ],
       },
@@ -115,6 +115,28 @@ export default {
       name: 'closing',
       type: 'text',
       title: 'Closing',
+    },
+    {
+      name: 'questions',
+      type: 'array',
+      title: 'FAQ Questions',
+      of: [
+        {
+          type: 'object',
+          fields: [
+            {
+              name: 'question',
+              type: 'string',
+              title: 'Question',
+            },
+            {
+              name: 'answer',
+              type: 'text',
+              title: 'Answer',
+            },
+          ],
+        },
+      ],
     },
   ],
   preview: {

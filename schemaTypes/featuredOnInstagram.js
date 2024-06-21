@@ -25,9 +25,14 @@ export default {
               title: 'Link',
               type: 'url',
             },
+            {
+              name: 'date',
+              title: 'Date',
+              type: 'datetime', // Adding a datetime field to track when posts are created
+            },
           ],
         },
       ],
     },
   ],
-}
+} 

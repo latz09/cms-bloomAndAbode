@@ -1,7 +1,8 @@
 import blogPost from './blogPost'
-import emailSubscription from './emailSubscription'
+
 import featuredContent from './featuredContent'
 import featuredOnInstagram from './featuredOnInstagram'
 import recentFavoritePosts from './recentFavoritePosts'
+import subscription from './subscription'
 
-export const schemaTypes = [blogPost, featuredContent, recentFavoritePosts, emailSubscription, featuredOnInstagram]
+export const schemaTypes = [blogPost, featuredContent, recentFavoritePosts, featuredOnInstagram, subscription]
